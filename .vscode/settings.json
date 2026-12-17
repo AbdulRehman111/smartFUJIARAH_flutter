@@ -1,0 +1,8 @@
+{
+    "java.configuration.updateBuildConfiguration": "interactive",
+    "errorLens.scrollbarHackEnabled": true,
+    "problems.decorations.enabled": true,
+    "errorLens.respectUpstreamEnabled": {
+        "statusBar": true
+    }
+}
